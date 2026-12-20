@@ -1,6 +1,6 @@
 # Literature Review
 
-**Generated:** 2026-10-01  
+**Generated:** 2026-12-20  
 **Corpus:** 37 papers across 4 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
@@ -25,10 +25,10 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Evaluation | 2 | 1 | 0 | — | 50% | 0.1 |
 | Method | 20 | 1 | 0 | — | 5% | 0.1 |
 | Application | 11 | 0 | 0 | — | 0% | 0.0 |
 | Survey | 4 | 0 | 0 | — | 0% | 0.0 |
+| Evaluation | 2 | 0 | 1 | -100% | 0% | 0.0 |
 
 ---
 

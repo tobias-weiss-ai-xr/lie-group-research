@@ -34,12 +34,12 @@
     "id": "evaluation",
     "name": "Evaluation",
     "total": 2,
-    "recent": 1,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 0.5,
-    "papers_per_month": 0.1,
-    "score": 50.0
+    "recent": 0,
+    "prior": 1,
+    "growth_pct": -100.0,
+    "recent_share": 0.0,
+    "papers_per_month": 0.0,
+    "score": -100.0
    }
   },
   {
@@ -365,13 +365,5 @@
    "papers": 1
   }
  ],
- "keyword_bursts": [
-  {
-   "keyword": "group convolution",
-   "recent": 1,
-   "total": 4,
-   "burst_score": 4.62,
-   "recent_share": 0.5
-  }
- ]
+ "keyword_bursts": []
 }

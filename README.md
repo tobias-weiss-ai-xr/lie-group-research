@@ -363,7 +363,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lie-gr
 | method | **20** | 1 | ████████████ |
 | application | **11** | 0 | ███████░░░░░ |
 | survey | **4** | 0 | ██░░░░░░░░░░ |
-| evaluation | **2** | 1 | █░░░░░░░░░░░ |
+| evaluation | **2** | 0 | █░░░░░░░░░░░ |
 
 ### By year
 
@@ -388,16 +388,10 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lie-gr
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Evaluation | 2 | 0.1/mo | 50% | 50 |
 | Method | 20 | 0.1/mo | 5% | 5 |
 | Application | 11 | 0.0/mo | 0% | 0 |
 | Survey | 4 | 0.0/mo | 0% | 0 |
-
-### Trending keywords
-
-| Keyword | Papers | Burst |
-|---------|--------|-------|
-| group convolution | 1 | 4.62 |
+| Evaluation | 2 | 0.0/mo | 0% | -100 |
 
 ### Top venues
 
@@ -424,7 +418,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/lie-gr
 | `survey/equivariant` | 2 |
 | `method/classical` | 3 |
 
-*Generated 2026-10 by `scripts/standard_stats.py`.*
+*Generated 2026-12 by `scripts/standard_stats.py`.*
 
 <!-- END CORPUS STATISTICS -->
 
